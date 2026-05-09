@@ -1,5 +1,5 @@
 {
-  "@context": "http://iiif.io/api/presentation/2/context.json",
+  "@context": "http://iiif.io/api/presentation/3/context.json",
   "id": "https://github.com/Richel325/iii-book-manifest/blob/main/silverpoint-book-manifest.json",
   "type": "Manifest",
   "label": {
